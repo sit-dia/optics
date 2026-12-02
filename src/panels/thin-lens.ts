@@ -130,7 +130,7 @@ export class ThinLensPanel extends BasePanel {
       min: 10,
       max: 200,
       step: 1,
-      value: 40,
+      value: 41,
       unit: 'mm',
     });
     this.doInput = this.addSlider({
@@ -139,7 +139,7 @@ export class ThinLensPanel extends BasePanel {
       min: 5,
       max: 500,
       step: 1,
-      value: 100,
+      value: 70,
       unit: 'mm',
     });
     this.addReadout({ id: 'thin-lens-di', label: 'Image distance d\u1d62', unit: 'mm' });
