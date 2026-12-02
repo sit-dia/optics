@@ -130,7 +130,7 @@ export class ThinLensPanel extends BasePanel {
       min: 10,
       max: 200,
       step: 1,
-      value: 41,
+      value: 43,
       unit: 'mm',
     });
     this.doInput = this.addSlider({
